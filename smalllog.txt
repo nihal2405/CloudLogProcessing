@@ -1,0 +1,3 @@
+INFO: Test start
+ERROR: Sample error
+INFO: Test end

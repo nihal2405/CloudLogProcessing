@@ -1,0 +1,14 @@
+{
+    "scriptFile": "splitter_function.py",
+    "entryPoint": "splitter_function",
+    "bindings": [
+      {
+        "name": "myblob",
+        "type": "blobTrigger",
+        "direction": "in",
+        "path": "incoming/{name}",
+        "connection": "AzureWebJobsStorage"
+      }
+    ]
+  }
+  

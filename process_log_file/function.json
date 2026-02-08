@@ -1,0 +1,14 @@
+{
+    "scriptFile": "function_app.py",
+    "entryPoint": "process_log_file",
+    "bindings": [
+      {
+        "name": "myblob",
+        "type": "blobTrigger",
+        "direction": "in",
+        "path": "chunks/{name}",
+        "connection": "AzureWebJobsStorage"
+      }
+    ]
+  }
+  
